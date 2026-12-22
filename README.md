@@ -1,85 +1,172 @@
+
 # 🎮 Kaçış Operasyonu | Escape Operation
 
-> Her engeli aşabilirsin. Peki gerçekten kaçabilecek misin?
+> Altınları topla. Tuzakları aş. Zamanı kontrol et. Gerçek çıkışı bul!
+
+![Game](https://img.shields.io/badge/Game-3D_Platform-orange?style=for-the-badge)
+![Developer](https://img.shields.io/badge/Developer-Solo_Developer-blue?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Playable-brightgreen?style=for-the-badge)
+
+---
 
 ## 📖 Oyun Hakkında
 
-Kaçış Operasyonu, oyuncunun tehlikelerle dolu parkurları,
-karmaşık labirentleri ve ölümcül tuzakları aşarak çıkış
-noktasına ulaşmaya çalıştığı 3 boyutlu bir macera ve
-platform oyunudur.
+**Kaçış Operasyonu**, refleks, strateji, keşif ve zaman kontrolü
+mekaniklerini bir araya getiren 3 boyutlu bir macera ve platform oyunudur.
 
-Yolculuğun boyunca altınları topla, engelleri aş,
-reflekslerini test et ve hayatta kalmak için doğru
-kararlar ver.
+Oyundaki temel amacın altınları toplamak, karmaşık labirentlerden
+geçmek, zorlu parkurları tamamlamak ve ölümcül tuzaklardan
+kurtularak kaçış noktasına ulaşmaktır.
 
-Ancak unutma, her şey göründüğü gibi olmayabilir...
+Ancak bu yolculukta yalnızca reflekslerine güvenmen yeterli
+olmayacak. Zamanı kontrol eden özel yeteneklerini doğru anlarda
+kullanmalı ve stamina seviyeni dikkatli yönetmelisin.
 
-## 🕹️ Oyun Özellikleri
+### Gerçekten kaçmaya hazır mısın?
+
+---
+
+## 🎯 Oyun Özellikleri
 
 - 🪙 Altın toplama ve skor sistemi
 - 🧩 Karmaşık labirentler
 - 🏃 Zorlu parkur ve platform mekanikleri
-- 🔥 Lav bölgeleri ve ölümcül engeller
-- ⚠️ Tehlikeli tuzaklar
-- 🎯 Refleks ve zamanlama gerektiren bölümler
-- 🚪 Gizemli kaçış noktası
-- 🎭 Beklenmedik final sürprizi
+- 🔥 Lav bölgeleri ve ölümcül kapanlar
+- ⚙️ Tehlikeli engeller ve tuzaklar
+- ⏪ 15 saniyelik zamanı geri sarma mekaniği
+- ⏳ Zamanı yavaşlatma yeteneği
+- ⚡ Stamina yönetim sistemi
+- 🧠 Stratejik karar verme
 - 🎮 Üçüncü şahıs kamera perspektifi
+- 🚪 Gizemli kaçış noktaları
+- 🎭 Beklenmedik final sürprizi
+
+---
+
+## ⏳ Zaman Kontrolü ve Özel Yetenekler
+
+Oyuncu, karşılaştığı tehlikeleri aşabilmek için zamanı
+kontrol eden iki özel yeteneğe sahiptir.
+
+| Tuş | Özel Yetenek | Açıklama |
+|-----|-------------|----------|
+| **E** | ⏪ Zamanı Geri Sarma | Zamanı 15 saniye geriye alarak yapılan hataları düzeltme imkânı sağlar. |
+| **Q** | 🐌 Zamanı Yavaşlatma | Zamanı yavaşlatarak tehlikeli engelleri ve tuzakları daha kontrollü geçmeni sağlar. |
+
+### ⚡ Stamina Yönetimi
+
+Stamina seviyeni dikkatli takip etmelisin.
+
+Özel yeteneklerini bilinçsizce kullanmak, en kritik anda
+savunmasız kalmana neden olabilir.
+
+- Yeteneklerini doğru zamanda kullan.
+- Engelleri geçmeden önce stratejini belirle.
+- Stamina seviyeni sürekli kontrol et.
+- Zaman kontrolü yeteneklerini avantajına çevir.
+
+> Zamanı kontrol edebilirsin, ama her hatayı telafi edemeyebilirsin.
+
+---
 
 ## ⚠️ Her Çıkış Gerçek Bir Çıkış Değildir!
 
-Tüm engelleri aşmış, altınları toplamış ve çıkışa
-ulaşmış olabilirsin. Ancak macera henüz bitmemiş olabilir.
+Altınları toplamış, labirentleri geçmiş, ölümcül kapanlardan
+kurtulmuş ve bütün parkurları tamamlamış olabilirsin.
 
-Vereceğin son karar seni özgürlüğe ulaştırabilir
-ya da bütün ilerlemeni sıfırlayabilir.
+Ancak macera sandığın yerde bitmeyebilir.
 
-Finalde seni bir sürpriz bekliyor.
+Finalde seni bekleyen bir sürpriz var. Vereceğin son karar,
+seni özgürlüğe ulaştırabilir ya da bütün ilerlemeni sıfırlayabilir.
 
-**Gördüğün her çıkışa güvenme!**
+Bu yüzden gördüğün her çıkışa güvenme.
 
-## 📸 Oyun İçi Görüntü
+**Bazen en büyük tuzak, kazandığını düşündüğün anda karşına çıkar.**
 
-<img width="1919" height="1077" alt="image" src="https://github.com/user-attachments/assets/36d5de43-1f6e-420b-b9dd-4e3664e026b2" />
+---
 
-<img width="1918" height="1079" alt="image" src="https://github.com/user-attachments/assets/87e39471-c19c-4147-80c9-d486c27c0139" />
+## 📸 Oyun İçi Görüntüler
 
-## 📥 İndir ve Oyna
+<div align="center">
 
-[![Oyunu İndir](https://img.shields.io/badge/Oyunu_İndir-278_MB-success?style=for-the-badge)](https://github.com/MuhammetAliBayrak61/Ka-_Operasyonu/releases/latest)
+<img width="100%" alt="Kaçış Operasyonu - Oyun Görüntüsü 1" src="https://github.com/user-attachments/assets/36d5de43-1f6e-420b-b9dd-4e3664e026b2" />
+
+<br><br>
+
+<img width="100%" alt="Kaçış Operasyonu - Oyun Görüntüsü 2" src="https://github.com/user-attachments/assets/87e39471-c19c-4147-80c9-d486c27c0139" />
+
+</div>
+
+---
+
+## 📥 Oyunu İndir ve Oyna
+
+Oynanabilir sürüm ücretsiz olarak GitHub Releases bölümünde
+paylaşılmıştır.
+
+[![Oyunu İndir](https://img.shields.io/badge/⬇_OYUNU_İNDİR-278_MB-2EA44F?style=for-the-badge)](https://github.com/MuhammetAliBayrak61/Ka-_Operasyonu/releases/latest)
+
+### Kurulum
 
 1. Yukarıdaki indirme bağlantısına tıkla.
 2. `Kacis_Operasyonu_Son.zip` dosyasını indir.
 3. ZIP dosyasını bir klasöre çıkart.
 4. Oyun dosyasını çalıştır.
-5. Kaçış macerasına başla!
+5. Kaçış operasyonuna başla!
+
+---
 
 ## 👨‍💻 Geliştirici
 
-**Muhammet Ali BAYRAK**
+### Muhammet Ali BAYRAK
+
+**Bağımsız Oyun Geliştiricisi | Solo Game Developer**
 
 Kaçış Operasyonu, tamamen bireysel olarak tasarladığım
 ve geliştirdiğim kişisel oyun projemdir.
 
-Oyunun geliştiricisi olarak oyun tasarımı, bölüm tasarımı,
-oynanış mekanikleri, programlama ve sistem entegrasyonu
-süreçlerini tek başıma gerçekleştirdim.
+Projenin tek geliştiricisi olarak aşağıdaki süreçleri
+kendim gerçekleştirdim:
 
-- [GitHub Profilim](https://github.com/MuhammetAliBayrak61)
+- Oyun konsepti ve tasarımı
+- Oyun mekaniklerinin geliştirilmesi
+- Karakter kontrol sistemleri
+- Zamanı geri sarma ve yavaşlatma mekanikleri
+- Stamina ve skor sistemleri
+- Labirent ve parkur tasarımları
+- Tuzak ve engel sistemleri
+- Kullanıcı arayüzü
+- Final senaryosu
+- Oyun sistemlerinin entegrasyonu
+
+[![GitHub](https://img.shields.io/badge/GitHub-MuhammetAliBayrak61-181717?style=for-the-badge&logo=github)](https://github.com/MuhammetAliBayrak61)
+
+---
 
 ## ⭐ Destek Ol
 
-Oyunumu beğendiysen GitHub üzerinden yıldız vererek
-projeme destek olabilirsin.
+Projeyi beğendiysen GitHub üzerinden yıldız vererek
+destek olabilirsin.
+
+Geri bildirimlerin ve önerilerin benim için değerlidir.
+
+---
 
 ## ©️ Telif Hakkı
 
-© Muhammet Ali BAYRAK — Kaçış Operasyonu.
+© Muhammet Ali BAYRAK — Kaçış Operasyonus
+
+Oyun projesi ve özgün oyun sistemleri Muhammet Ali BAYRAK
+tarafından geliştirilmiştir.
 
 Tüm hakları saklıdır.
 
 ---
 
-**Altınları topla. Tuzakları aş. Hayatta kal.
-Ve en önemlisi, doğru çıkışı bul!**
+<div align="center">
+
+### 🪙 Topla • 🏃 İlerle • ⏳ Zamanı Kontrol Et • 🚪 Kaç
+
+**Zaman senin elinde, peki kaderin de öyle mi?**
+
+</div>
